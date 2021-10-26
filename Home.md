@@ -1,3 +1,3 @@
 Welcome to the zenodotus wiki!
 
-User stories go here.
+[User Stories](https://github.com/TechAndCheck/zenodotus/wiki/User-Stories)
