@@ -28,7 +28,7 @@ Since scraping can take time (minutes sometimes), pretty much everything involve
 - Deployed to production environment
 - FactStream auto import including ClaimReview
 
-### Todo (not complete)
+### TODO (not complete)
 - Flush out CRUD for users including registration/approval form
 - Super administration
 - Video search
@@ -40,6 +40,8 @@ Since scraping can take time (minutes sometimes), pretty much everything involve
 - ClaimReview text search
 - More MediaReview scrapers, including YouTube (in progress), TikTok, Rumble, BitChute, etc.
 - Linking of accounts across multiple platforms? (This is hard)
+- Improve the UI/UX
+- Apply brand design (once complete)
 
 # User Stories
 User stories can be found at [this link](https://github.com/TechAndCheck/zenodotus/wiki/User-Stories).
