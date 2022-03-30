@@ -6,7 +6,7 @@ Zenodotus (aka Project Greenhouse) is a system that encompasses two main use cas
 
 ## Reasoning
 The reason for the archive covers a few bases:
-- Media that is fact-checked is often taken down from social media pages (indeed, this is somewhat the intended goal), however this also means that we no longer have a copy of the media that was actually fact-checked. This isn't very useful for reviewing previous fact checks or building tools on to of MediaReview.
+- Media that is fact-checked is often taken down from social media pages (indeed, this is somewhat the intended goal), however this also means that we no longer have a copy of the media that was actually fact-checked. This isn't very useful for reviewing previous fact checks or building tools on top of MediaReview.
 - Misinformation and disinformation often begins in one region of the world and then spreads. On the IFCN mailing list one of the most common requests is if another fact-checker somewhere else has seen or debunked a piece of media that has popped up in someone's region. To that end, archiving all media that has been fact-checked will allow reverse image and video (perhaps audio as well) searching. Hopefully this will become a part of the workflow of any fact checker when doing due diligence in the course of their reporting.
 - Provide a dataset for researchers and academics to build their tools off of (this is tertiary and not in the current scope due to legality questions we're still working out).
 
