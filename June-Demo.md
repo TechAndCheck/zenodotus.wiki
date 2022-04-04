@@ -28,20 +28,26 @@ Since scraping can take time (minutes sometimes), pretty much everything involve
 - Deployed to production environment
 - FactStream auto import including ClaimReview
 
-### TODO (not complete)
+### TODO for June Demo
 - Flush out CRUD for users including registration/approval form
-- Super administration
 - Video search
+- More MediaReview scrapers, including YouTube (in progress), TikTok, Rumble, BitChute, etc.
+- Improve the UI/UX
+- Brand design/collateral
+- Apply brand design to interface (if possible)
+
+### TODO Eventually
+
+_We will clarify these timelines later._ 
+
+- Super administration
 - ClaimReview specific public-facing section
   - Downloading of full dataset
   - Updates since last week or whatever
   - Scraping of Google's Fact Check Tool for new ClaimReview
   - Scraping of fact-checkers' websites for embedded ClaimReview (FullFact etc.)
 - ClaimReview text search
-- More MediaReview scrapers, including YouTube (in progress), TikTok, Rumble, BitChute, etc.
 - Linking of accounts across multiple platforms? (This is hard)
-- Improve the UI/UX
-- Apply brand design (once complete)
 
 # User Stories
 User stories can be found at [this link](https://github.com/TechAndCheck/zenodotus/wiki/User-Stories).
