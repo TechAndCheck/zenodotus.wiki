@@ -1,4 +1,4 @@
-_This is a living document that emerged from #177. Please prune it like a beautiful bonsai tree._
+_This is a living document that emerged from [#177](https://github.com/TechAndCheck/zenodotus/issues/177). Please prune it like a beautiful bonsai tree._
 
 ### Media Archive Search/Browse Experience
 
