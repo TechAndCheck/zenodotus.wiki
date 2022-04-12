@@ -41,7 +41,7 @@ Similar to the above, but customized around the fact checks themselves rather th
 These will have both actual canonical view pages, and component representations that can show up around the site. (I.e., a piece of media should have its own canonical URL, and also have a simplified representation that would show up in a grouped view, i.e. search/browse results, on an author page, etc.) Most generic form of each is the entity's own metadata + related other entities.
 
 - Media (e.g., Instagram post, TikTok video, etc.)
-  - + Download in archive format
+  - Download in archive format
 - Fact Check
 - Author (`*_user`)
 
