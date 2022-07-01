@@ -22,6 +22,8 @@
 #### 🔒🔒 Admin Area
 - Account requests (approve/deny)
 - User management (enable/disable/permissions)
+- Media vault management
+- Scrape job status management
 
 ## Functional Architecture
 
