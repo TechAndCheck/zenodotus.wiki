@@ -1,4 +1,29 @@
-_This is a living document that emerged from [#177](https://github.com/TechAndCheck/zenodotus/issues/177). Please prune it like a beautiful bonsai tree._
+## Sitemap
+
+#### Public Area
+- Welcome / Home
+- Fact-Check Data: Description page of what the data is and how to get access
+  - Depending on length, this could perhaps be reduced to just a section on the home page, but it is nice to have a stable URL to link to / share.
+- MediaVault: Description page of what the vault is and how to get access
+  - Depending on length, this could perhaps be reduced to just a section on the home page, but it is nice to have a stable URL to link to / share.
+  - We may not _want_ to publicize this much.
+- ClaimReview: [schema](https://schema.org/ClaimReview) description page
+- MediaReview: [schema](https://schema.org/MediaReview) description page
+- Insights (data dashboard, charts, etc.)
+- About / Team / Credits / Contact
+- Apply for an Account
+- Sign in / Forgot password / etc.
+
+#### 🔒 User Area
+- Download Data
+- MediaVault
+- Settings
+
+#### 🔒🔒 Admin Area
+- Account requests (approve/deny)
+- User management (enable/disable/permissions)
+
+## Functional Architecture
 
 ### Media Archive Search/Browse Experience
 
