@@ -4,6 +4,7 @@ MediaVault
 * Complete MVP by Global Fact - DONE!
 * * This covers scraping for Twitter/Facebook/Instagram, text and image/video search, ingest of MediaReview fields and URLs from FactStream, user management
 * Live ingest from FactStream - July 1
+* * Delayed due to some interesting bugs when importing using the script from FactStream and Chris not wanting to deploy anything before he disappears that may affect FactStream.
 * Work on bringing in MediaReview from Simon’s feed
 * Implement design and UX plan for front-end
 * Initial testing by team
