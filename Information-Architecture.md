@@ -1,5 +1,3 @@
-## Sitemap
-
 - Welcome / Home
 - Download the Data: Either a link to download the data, or a description of how to request access, depending on if the user is authenticated + authorized or not.
 - Guide to the Data: Guide to the [ClaimReview](https://schema.org/ClaimReview) and [MediaReview](https://schema.org/MediaReview) schemas (partially adapted from the [ClaimReview Project](https://www.claimreviewproject.com/) site) and anything else to know about the data download.
