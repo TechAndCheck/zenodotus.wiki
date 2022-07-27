@@ -1,3 +1,5 @@
+🐦 **Note:** This sitemap is currently being collaboratively edited by the T&C team via a Google doc ([🔒 private link](https://docs.google.com/document/d/1IXfbbfHew7bq4emEeXNC99-3vR0uA1HWP3dP5g43BLM)). This page is closer to a snapshot and may not be current. Don't consider this page canonical until this canary note is removed. (We really need a canary emoji.)
+
 ### Sitemap
 
 - Welcome / Home
