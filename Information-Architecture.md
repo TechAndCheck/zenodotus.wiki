@@ -75,4 +75,5 @@ These will have both actual canonical view pages, and component representations 
 - Media (e.g., Instagram post, TikTok video, etc.)
   - Download in archive format (JSON of object; binary media file; both zipped?)
 - Author (`*_user`)
-  - Includes all 
+  - Includes all media associated with that author
+  - Download collection of media for that author in archive format
