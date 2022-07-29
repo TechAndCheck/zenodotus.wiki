@@ -5,9 +5,10 @@
 - Welcome / Home
 - Download the Data: Either a link to download the data, or a description of how to request access, depending on if the user is authenticated + authorized or not.
 - Guide to the Data: Guide to the [ClaimReview](https://schema.org/ClaimReview) and [MediaReview](https://schema.org/MediaReview) schemas (partially adapted from the [ClaimReview Project](https://www.claimreviewproject.com/) site) and anything else to know about the data download.
-- Insights: Examples and illustrations of interesting data, charts, etc.
+- Visualizations/Highlights: Examples and illustrations of interesting data, charts, etc.
 - MediaVault: If authorized, the user will have access to the MediaVault.
-- About: About the lab, team, credits/acknowledgements, contact.
+- About the lab: About the lab, team, credits/acknowledgements, contact.
+- Contact
 - Sign up / Request account: Page for requesting access to the site.
 - Log in
 
@@ -16,21 +17,21 @@
 The site will require registration to download the FCI data and (if granted permission) to use MediaVault.
 
 - Request an account
-  - Users choose a username/password and provide some application details for T&C folks to evaluate
-  - Users must confirm email address before account is actually sent to admin inbox
-  - Users with pending approvals can't do anything besides view their approval status
-  - Post-approval, users will have access to the FCI data download and (if authorized) to MediaVault
+  - Applicants enter email address and provide some application details for T&C folks to evaluate
+  - Applicants must confirm email address before application is actually sent to admin inbox
+  - If approved, applicants will become users and must create a password
 - Log in
   - Forgot/reset PW
   - Would like to support MFA
 - Settings (change email, password, name, etc.)
-- Delete account
+- Delete account?
 
 ### 🔒🔒 Administration
 
-- User management
+- Applicant management
   - View registration request inbox
   - Approve/deny registration requests
+- User management
   - Enable/disable users
   - Grant user permissions (e.g., MediaVault access)
   - Trigger user reset emails
