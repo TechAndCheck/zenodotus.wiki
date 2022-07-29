@@ -7,6 +7,9 @@
 - Guide to the Data: Guide to the [ClaimReview](https://schema.org/ClaimReview) and [MediaReview](https://schema.org/MediaReview) schemas (partially adapted from the [ClaimReview Project](https://www.claimreviewproject.com/) site) and anything else to know about the data download.
 - Visualizations/Highlights: Examples and illustrations of interesting data, charts, etc.
 - MediaVault: If authorized, the user will have access to the MediaVault.
+  - Search/Browse
+  - Author page: Shows media by author and allows downloading of MediaReview data for that author
+  - Media page: Shows individual piece of media (as canonical URL)
 - About the lab: About the lab, team, credits/acknowledgements, contact.
 - Contact
 - Sign up / Request account: Page for requesting access to the site.
