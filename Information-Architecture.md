@@ -1,33 +1,46 @@
 🐦 **Note:** This sitemap is currently being collaboratively edited by the T&C team via a Google doc ([🔒 private link](https://docs.google.com/document/d/1IXfbbfHew7bq4emEeXNC99-3vR0uA1HWP3dP5g43BLM)). This page is closer to a snapshot and may not be current. Don't consider this page canonical until this canary note is removed. (We really need a canary emoji.)
 
-### Sitemap
+### Overall
+
+- Fact-Check Insights is available at `www.factcheckinsights.com`
+- Media Vault is available at `www.{tbd}.com`
+   - All authentication-related (login, etc.) and authenticated (post-login app) Vault pages will be served from `vault.factcheckinsights.com` so that it can share the auth cookie with Insights.
+
+### Insights Sitemap
 
 - Welcome / Home
 - Download the Data: Either a link to download the data, or a description of how to request access, depending on if the user is authenticated + authorized or not.
-- Guide to the Data: Guide to the [ClaimReview](https://schema.org/ClaimReview) and [MediaReview](https://schema.org/MediaReview) schemas (partially adapted from the [ClaimReview Project](https://www.claimreviewproject.com/) site) and anything else to know about the data download.
-- Visualizations/Highlights: Examples and illustrations of interesting data, charts, etc.
-- MediaVault: If authorized, the user will have access to the MediaVault.
-  - Search/Browse
-  - Author page: Shows media by author and allows downloading of MediaReview data for that author
-  - Media page: Shows individual piece of media (as canonical URL)
-- About the lab: About the lab, team, credits/acknowledgements, contact.
+- Guide to the Data: Explanations about what the data is and how to use it.
+- Highlights: Examples and illustrations of interesting data, charts, etc.
+- About: About the lab, team, credits/acknowledgements, contact.
 - Contact
-- Sign up / Request account: Page for requesting access to the site.
+- Request access: Application form for requesting an account.
 - Log in
 
-### 🔒 Users
+### Vaults Sitemap
 
-The site will require registration to download the FCI data and (if granted permission) to use MediaVault.
+This site will be hosted at a Vault-specific domain (TBD), but the login pages and the post-login Vault itself will be hosted on `vault.factcheckinsights.com`. The user shouldn't notice anything has changed besides the domain, but this allows shared authentication credentials with Insights.
 
-- Request an account
-  - Applicants enter email address and provide some application details for T&C folks to evaluate
+- Welcome / Home
+- Vault: Locked unless the user is logged in and has Vault access.
+- About
+- Contact
+- Request access: Application form for requesting an account.
+- Log in
+
+### 🔒 Authentication details
+
+The site will require registration to download the Insights data and (if granted permission) to use Vault.
+
+- Request access
+  - Applicants enter name, email, and some other application details for T&C folks to evaluate
   - Applicants must confirm email address before application is actually sent to admin inbox
   - If approved, applicants will become users and must create a password
 - Log in
   - Forgot/reset PW
   - Would like to support MFA
 - Settings (change email, password, name, etc.)
-- Delete account?
+- Delete account
 
 ### 🔒🔒 Administration
 
