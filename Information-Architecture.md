@@ -17,7 +17,7 @@
 - Request access: Application form for requesting an account.
 - Log in
 
-### Vaults Sitemap
+### Vault Sitemap
 
 This site will be hosted at a Vault-specific domain (TBD), but the login pages and the post-login Vault itself will be hosted on `vault.factcheckinsights.com`. When the user is logging in, signing up, or in the Vault, the navigation will be different and we'll need to have something like "Back to home" or something
 
