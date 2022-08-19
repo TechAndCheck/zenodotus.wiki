@@ -19,14 +19,23 @@
 
 ### Vaults Sitemap
 
-This site will be hosted at a Vault-specific domain (TBD), but the login pages and the post-login Vault itself will be hosted on `vault.factcheckinsights.com`. The user shouldn't notice anything has changed besides the domain, but this allows shared authentication credentials with Insights.
+This site will be hosted at a Vault-specific domain (TBD), but the login pages and the post-login Vault itself will be hosted on `vault.factcheckinsights.com`. When the user is logging in, signing up, or in the Vault, the navigation will be different and we'll need to have something like "Back to home" or something
 
-- Welcome / Home
-- Vault: Locked unless the user is logged in and has Vault access.
+#### When not logged in:
+
+- Home
 - About
 - Contact
-- Request access: Application form for requesting an account.
+- Request access
 - Log in
+  - Accessible from the public site, but hosted by `vault.factcheckinsights.com`
+  - This should still render the navbar with the other links on it
+
+#### When logged in:
+
+- The Vault
+- Settings
+- Log out
 
 ### 🔒 Authentication details
 
