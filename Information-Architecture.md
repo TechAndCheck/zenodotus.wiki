@@ -29,8 +29,9 @@
 - Highlights
 - About Us
 - Contact
-- Settings
-- Log out
+- (User's Name): This will collapse to a drop-down (displaying only the user's name) at smaller screen sizes.
+  - Settings
+  - Log out
 
 ![Insights - Logged In](https://user-images.githubusercontent.com/4731/185960789-b4655b96-ad5a-4958-b652-a7b8d67b1311.png)
 
@@ -57,8 +58,9 @@ This site will be hosted at a Vault-specific domain (TBD), but the login pages a
 - [Search bar]: Allows searching from any page
 - About Us
 - Contact
-- Settings
-- Log out
+- (User's Name): This will collapse to a drop-down (displaying only the user's name) at smaller screen sizes.
+  - Settings
+  - Log out
 
 ![Vault - Logged In](https://user-images.githubusercontent.com/4731/185974902-44473640-8fba-4d2f-b837-f21f9b8c895e.png)
 
