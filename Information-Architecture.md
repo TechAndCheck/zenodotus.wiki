@@ -41,7 +41,7 @@ This site will be hosted at a Vault-specific domain (TBD), but the login pages a
 #### When not logged in:
 
 - Logo: Goes to home page
-- About
+- About Us
 - Contact
 - Request access
 - Log in
@@ -55,11 +55,12 @@ This site will be hosted at a Vault-specific domain (TBD), but the login pages a
 - Logo: Goes to home page
 - Dashboard: Contains search bar, most recent archived item feed, whatever else we want
 - [Search bar]: Allows searching from any page
-- _I suggest About Us and Contact only show up in the footer while logged in to make room for the search._
+- About Us
+- Contact
 - Settings
 - Log out
 
-![Vault - Logged In](https://user-images.githubusercontent.com/4731/185961086-19f1b014-8e82-4483-aead-14fd425dc7a4.png)
+![Vault - Logged In](https://user-images.githubusercontent.com/4731/185974902-44473640-8fba-4d2f-b837-f21f9b8c895e.png)
 
 ### 🔒 Authentication details
 
