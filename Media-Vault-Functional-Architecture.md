@@ -1,8 +1,6 @@
 _This was split off from [Information Architecture](https://github.com/TechAndCheck/zenodotus/wiki/Information-Architecture)._
 
-### MediaVault Functional Architecture
-
-#### Search/browse experience
+### Search/browse experience
 
 Conceptually, searching and browsing are two distinct activities. Technically, they share a lot of interface and UX. In both cases, you likely want to filter the dataset by the same set of attributes. "Search" just adds a particular needle shape to the filter attributes.
 
@@ -22,7 +20,7 @@ Conceptually, searching and browsing are two distinct activities. Technically, t
 - Navigate through set (incl. pagination)
 - Drill into individual piece of media or author
 
-#### View Pages/Components
+### View Pages/Components
 
 These will have both actual canonical view pages, and component representations that can show up around the site. (I.e., a piece of media should have its own canonical URL, and also have a simplified representation that would show up in a grouped view, i.e. search/browse results, on an author page, etc.) Most generic form of each is the entity's own metadata + related other entities.
 
