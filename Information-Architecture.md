@@ -8,24 +8,35 @@
 
 ### Insights Sitemap
 
-- Welcome / Home
-- Download the Data: Either a link to download the data, or a description of how to request access, depending on if the user is authenticated + authorized or not.
-- Guide to the Data: Explanations about what the data is and how to use it.
+#### When not logged in:
+
+- Logo: Goes to home page
+- Download the Data: Describes how to request access
+- Guide to the Data: Explanations about what the data is and how to use it
 - Highlights: Examples and illustrations of interesting data, charts, etc.
-- About: About the lab, team, credits/acknowledgements, contact.
+- About Us: About the lab, team, credits/acknowledgements, etc.
 - Contact
 - Request access: Application form for requesting an account.
 - Log in
 
-#### When not logged in:
-![Insights - Public](https://user-images.githubusercontent.com/4731/185959998-4ebbbaf2-4a42-4309-ab05-39bde97ab036.png)
+![Insights - Public](https://user-images.githubusercontent.com/4731/185960769-8a534564-639c-4a8e-86c2-8f69c8a6ce2b.png)
 
 #### When logged in:
-![Insights - Logged In](https://user-images.githubusercontent.com/4731/185960006-6d81deb2-49c0-4094-b28a-73ef853253fa.png)
+
+- Logo
+- Download the Data: Allows downloading the data
+- Guide to the Data
+- Highlights
+- About Us
+- Contact
+- Settings
+- Log out
+
+![Insights - Logged In](https://user-images.githubusercontent.com/4731/185960789-b4655b96-ad5a-4958-b652-a7b8d67b1311.png)
 
 ### Vault Sitemap
 
-This site will be hosted at a Vault-specific domain (TBD), but the login pages and the post-login Vault itself will be hosted on `vault.factcheckinsights.com`. When the user is logging in, signing up, or in the Vault, the navigation will be different and we'll need to have something like "Back to home" or something
+This site will be hosted at a Vault-specific domain (TBD), but the login pages and the post-login Vault itself will be hosted on `vault.factcheckinsights.com`.
 
 #### When not logged in:
 
@@ -37,17 +48,18 @@ This site will be hosted at a Vault-specific domain (TBD), but the login pages a
   - Accessible from the public site, but hosted by `vault.factcheckinsights.com`
   - This should still render the navbar with the other links on it
 
-![Vault - Public](https://user-images.githubusercontent.com/4731/185960100-7c0c60af-e42f-46b0-addc-0e9eec7cd7ea.png)
+![Vault - Public](https://user-images.githubusercontent.com/4731/185961061-81dc7e6b-a6e8-466b-a537-0ffb6e9edb54.png)
 
 #### When logged in:
 
 - Logo: Goes to home page
 - Dashboard: Contains search bar, most recent archived item feed, whatever else we want
 - [Search bar]: Allows searching from any page
+- _I suggest About Us and Contact only show up in the footer while logged in to make room for the search._
 - Settings
 - Log out
 
-![Insights - Logged In](https://user-images.githubusercontent.com/4731/185960124-b78cb4db-e25e-43ab-812d-5bb7b0141682.png)
+![Vault - Logged In](https://user-images.githubusercontent.com/4731/185961086-19f1b014-8e82-4483-aead-14fd425dc7a4.png)
 
 ### 🔒 Authentication details
 
