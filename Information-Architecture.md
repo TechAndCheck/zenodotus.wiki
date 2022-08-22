@@ -17,13 +17,19 @@
 - Request access: Application form for requesting an account.
 - Log in
 
+#### When not logged in:
+![Insights - Public](https://user-images.githubusercontent.com/4731/185959998-4ebbbaf2-4a42-4309-ab05-39bde97ab036.png)
+
+#### When logged in:
+![Insights - Logged In](https://user-images.githubusercontent.com/4731/185960006-6d81deb2-49c0-4094-b28a-73ef853253fa.png)
+
 ### Vault Sitemap
 
 This site will be hosted at a Vault-specific domain (TBD), but the login pages and the post-login Vault itself will be hosted on `vault.factcheckinsights.com`. When the user is logging in, signing up, or in the Vault, the navigation will be different and we'll need to have something like "Back to home" or something
 
 #### When not logged in:
 
-- Home
+- Logo: Goes to home page
 - About
 - Contact
 - Request access
@@ -31,12 +37,17 @@ This site will be hosted at a Vault-specific domain (TBD), but the login pages a
   - Accessible from the public site, but hosted by `vault.factcheckinsights.com`
   - This should still render the navbar with the other links on it
 
+![Vault - Public](https://user-images.githubusercontent.com/4731/185960100-7c0c60af-e42f-46b0-addc-0e9eec7cd7ea.png)
+
 #### When logged in:
 
-- Dashboard
-- [Search bar]
+- Logo: Goes to home page
+- Dashboard: Contains search bar, most recent archived item feed, whatever else we want
+- [Search bar]: Allows searching from any page
 - Settings
 - Log out
+
+![Insights - Logged In](https://user-images.githubusercontent.com/4731/185960124-b78cb4db-e25e-43ab-812d-5bb7b0141682.png)
 
 ### 🔒 Authentication details
 
