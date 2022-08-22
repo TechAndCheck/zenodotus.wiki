@@ -33,7 +33,8 @@ This site will be hosted at a Vault-specific domain (TBD), but the login pages a
 
 #### When logged in:
 
-- The Vault
+- Dashboard
+- [Search bar]
 - Settings
 - Log out
 
