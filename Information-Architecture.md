@@ -30,10 +30,11 @@
 - About Us
 - Contact
 - (User's Name): Drop-down menu
+  - Switch to MediaVault (if has access)
   - Settings
   - Log out
 
-![Insights - Logged In](https://user-images.githubusercontent.com/4731/186504849-fbde0d1d-27b1-4b23-a06e-195f14fc5403.png)
+![Insights - Logged In](https://user-images.githubusercontent.com/4731/186516245-4a9f258c-6558-4950-b3aa-77d0e4713d69.png)
 
 ### Vault Sitemap
 
@@ -54,10 +55,11 @@ This site will be hosted at a Vault-specific domain (TBD), but the login pages a
 - Guide to MediaVault
 - [Search bar]: Allows searching from any page
 - (User's Name): Drop-down menu
+  - Switch to Fact-Check Insights
   - Settings
   - Log out
 
-![Vault - Logged In](https://user-images.githubusercontent.com/4731/186504947-320b535c-4671-4f91-b607-d34ef3e83b4c.png)
+![Vault - Logged In](https://user-images.githubusercontent.com/4731/186516322-42e7dc56-4b46-4321-a29d-66acc61d6c32.png)
 
 ### 🔒 Authentication pages
 
