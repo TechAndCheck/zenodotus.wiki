@@ -19,7 +19,7 @@
 - Request access: Application form for requesting an account.
 - Log in
 
-![Insights - Public](https://user-images.githubusercontent.com/4731/186458825-0a2edd74-a752-4ae0-9d8d-5b5024fdac76.png)
+![Insights - Public](https://user-images.githubusercontent.com/4731/186504836-6d914b87-0d4f-47c8-aa59-1c61c2e3e26f.png)
 
 #### When logged in:
 
@@ -33,7 +33,7 @@
   - Settings
   - Log out
 
-![Insights - Logged In](https://user-images.githubusercontent.com/4731/186458897-f0b92245-655f-4913-ab41-c8100329b011.png)
+![Insights - Logged In](https://user-images.githubusercontent.com/4731/186504849-fbde0d1d-27b1-4b23-a06e-195f14fc5403.png)
 
 ### Vault Sitemap
 
@@ -42,14 +42,10 @@ This site will be hosted at a Vault-specific domain (TBD), but the login pages a
 #### When not logged in:
 
 - Logo: Goes to home page
-- About Us
-- Contact
 - Request access
 - Log in
-  - Accessible from the public site, but hosted by `vault.factcheckinsights.com`
-  - This should still render the navbar with the other links on it
 
-![Vault - Public](https://user-images.githubusercontent.com/4731/186458953-dc6765c5-db21-4d1b-a3de-3cfddd195a50.png)
+![Vault - Public](https://user-images.githubusercontent.com/4731/186504917-00a9bd05-f3a8-4046-b5f9-a8b78465d4d1.png)
 
 #### When logged in:
 
@@ -57,13 +53,11 @@ This site will be hosted at a Vault-specific domain (TBD), but the login pages a
 - Dashboard: Contains search bar, most recent archived item feed, whatever else we want
 - Guide to MediaVault
 - [Search bar]: Allows searching from any page
-- About Us
-- Contact
 - (User's Name): Drop-down menu
   - Settings
   - Log out
 
-![Vault - Logged In](https://user-images.githubusercontent.com/4731/186458980-60b0fff0-d514-4a0c-b100-ee9f37e5ea62.png)
+![Vault - Logged In](https://user-images.githubusercontent.com/4731/186504947-320b535c-4671-4f91-b607-d34ef3e83b4c.png)
 
 ### 🔒 Authentication pages
 
