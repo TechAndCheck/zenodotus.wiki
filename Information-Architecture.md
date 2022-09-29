@@ -2,9 +2,9 @@
 
 ### Overall
 
-- Fact-Check Insights is available at `www.factcheckinsights.com`
-- Media Vault is available at `www.{tbd}.com`
-   - All authentication-related (login, etc.) and authenticated (post-login app) Vault pages will be served from `vault.factcheckinsights.com` so that it can share the auth cookie with Insights.
+- Fact-Check Insights is available at `www.factcheckinsights.org`
+- Media Vault is available at `vault.factcheckinsights.org`, but also has an in-bound marketing redirect URL TBD.
+- By hosting both sites at the same primary domain, authentication can more easily be shared between them.
 
 ### Insights Sitemap
 
@@ -37,8 +37,6 @@
 ![Insights - Logged In](https://user-images.githubusercontent.com/4731/186516245-4a9f258c-6558-4950-b3aa-77d0e4713d69.png)
 
 ### Vault Sitemap
-
-This site will be hosted at a Vault-specific domain (TBD), but the login pages and the post-login Vault itself will be hosted on `vault.factcheckinsights.com`.
 
 #### When not logged in:
 
