@@ -4,8 +4,8 @@ This should be features, not technical, we can figure that out as we go. This is
 
 Please add and edit, leave notes, whatever!
 
-- [ ] ClaimReview being sent over from FactStream
-- [ ] ClaimReview being added on ingestion
+- [X] ClaimReview being sent over from FactStream
+- [X] ClaimReview being added on ingestion
 - [ ] Archived Media detail page with full ClaimReview
 - [ ] Fix video search speed
 - [x] SSL Certs ([#435](https://github.com/TechAndCheck/zenodotus/issues/435))
