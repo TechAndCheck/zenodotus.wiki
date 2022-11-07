@@ -8,7 +8,7 @@ Please add and edit, leave notes, whatever!
 - ClaimReview being added on ingestion
 - Archived Media detail page with full ClaimReview
 - Fix video search speed
-- SSL Certs
+- SSL Certs - DONE
 - Email for hello@
 - Video streaming speed
 - Privacy Policy
