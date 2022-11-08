@@ -6,6 +6,8 @@ Please add and edit, leave notes, whatever!
 
 - [X] ClaimReview being sent over from FactStream
 - [X] ClaimReview being added on ingestion
+- [ ] Send ClaimReview from FactStream to Hypatia
+- [ ] Adjust ingest endpoint to accept ClaimReview only as well
 - [ ] Archived Media detail page with full ClaimReview
 - [ ] Fix video search speed
 - [x] SSL Certs ([#435](https://github.com/TechAndCheck/zenodotus/issues/435))
