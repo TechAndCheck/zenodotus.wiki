@@ -12,7 +12,7 @@ Please add and edit, leave notes, whatever!
 - [ ] Archived Media detail page with full ClaimReview
 - [ ] Fix video search speed
 - [x] SSL Certs ([#435](https://github.com/TechAndCheck/zenodotus/issues/435))
-- [ ] Email for hello@ ([#423](https://github.com/TechAndCheck/zenodotus/issues/423))
+- [x] Email for hello@ ([#423](https://github.com/TechAndCheck/zenodotus/issues/423))
 - [ ] Video streaming speed
 - [ ] Privacy Policy ([#389](https://github.com/TechAndCheck/zenodotus/issues/389))
 - [ ] Terms and Conditions ([#289](https://github.com/TechAndCheck/zenodotus/issues/289))
